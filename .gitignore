@@ -1,0 +1,77 @@
+# Environment variables - NEVER commit these
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+backend/.env
+frontend/.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Node.js
+node_modules/
+.next/
+out/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+postgres_data/
+redis_data/
+
+# Logs
+*.log
+logs/
+
+# Generated / local
+backend/celerybeat-schedule
+frontend/.env.local
+frontend/tsconfig.tsbuildinfo
+celerybeat-schedule
+
+# Test virtual environments
+backend/.test-venv/
+
+# Local backups / dumps
+backups/
+
+# Credential-bearing local files (must never be committed)
+.env.bak-premove
+*.bak-premove
+fx-provement.txt
